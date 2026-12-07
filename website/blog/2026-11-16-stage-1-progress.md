@@ -16,7 +16,7 @@ Stage 1 (Foundation) has run longer than planned, but all nine of its original d
 ## What is done
 
 - **Library.** Core concepts, the transition, architecture, [Beyond the Box](/docs/design/organic-forms-and-materials), [Light on the Land](/docs/design/light-on-the-land), the [Technology catalog](/docs/technical/technology-catalog), the [Technology horizon](/docs/technical/technology-horizon) and the [Urban retrofit guide](/docs/technical/urban-retrofit-guide). The library is organized as one story in nine parts; see [Start Here](/docs/START-HERE).
-- **Visual system and 3D model.** A shared [visual language](/docs/design/visual-language), color and light rules, layout diagrams, and a [3D reference model](pathname:///light-city-project/model/index.html?phase=1) of the radial plan with Phase 1, 2 and 3 layers.
+- **Visual system and 3D model.** A shared [visual language](/docs/design/visual-language), color and light rules, layout diagrams, and a [3D reference model](pathname:///model/index.html?phase=1) of the radial plan with Phase 1, 2 and 3 layers.
 - **Homes and households.** Five home types from a tiny home to a draft three-bedroom family home, a who-fits-where guide, and a [household financial model](/docs/project/development-stages#household-model-november-2026-draft): about 110 homes for 200 residents.
 - **Economy and migration.** A draft plan to move the inside economy from dollar fees to Light hours, a time credit, in four steps that residents vote on. See [Economy and Migration](/docs/project/economy-and-migration).
 - **Site locations.** Five candidate regions in four countries, all above 350 ft, scored and mapped in [Site locations](/docs/project/site-locations).

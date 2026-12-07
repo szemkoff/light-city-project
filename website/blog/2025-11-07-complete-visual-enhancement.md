@@ -98,7 +98,7 @@ With comprehensive visual documentation in place, we can now focus on:
 
 ---
 
-**View the enhanced documentation**: [Light City Project](https://szemkoff.github.io/light-city-project/)
+**View the enhanced documentation**: [Light City Project](https://lightcityproject.org/)
 
 The vision is becoming clearer with every update.
 

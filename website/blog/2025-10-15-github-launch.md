@@ -24,7 +24,7 @@ This includes:
 - Full version control history
 
 ### Live Documentation Site
-Visit our beautiful Docusaurus-powered site at [szemkoff.github.io/light-city-project](https://szemkoff.github.io/light-city-project/)
+Visit our beautiful Docusaurus-powered site at [lightcityproject.org](https://lightcityproject.org/)
 
 Features:
 - Professional navigation and search

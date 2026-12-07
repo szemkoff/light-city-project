@@ -7,8 +7,8 @@ const config: Config = {
   tagline: 'Anchoring a Higher-Consciousness Civilization',
   favicon: 'img/favicon.svg',
 
-  url: 'https://szemkoff.github.io',
-  baseUrl: '/light-city-project/',
+  url: 'https://lightcityproject.org',
+  baseUrl: '/',
 
   organizationName: 'szemkoff',
   projectName: 'light-city-project',
